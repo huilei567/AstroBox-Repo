@@ -4458,8 +4458,8 @@ dot-matrix22bbb26f:media/icon.pngBmedia/cover.pngJ	像素风J数字J心率R
 bend-three2d0848d5:media/icon.pngBmedia/cover.pngJ步数J运动健康J动态RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541Zxmb10nfcZxmb11nfcp�
 979802351647跨线时分	watchface"xianshengxingge-watchface*	crossline24379092:media/icon.pngBmedia/cover.pngJ数字J步数J运动健康RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmws5Zxmws3Zxmb9Zxmb9pZxmws441Zxmws541Zxmb10nfcZxmb11nfcp�
 com.shatangju.play.ringleap	马戏团	quick_app"andros92*-astrobox-resource-com-shatangju-play-ringleap20c9b993:media/icon.pngBmedia/cover.pngJ马戏J街机J跳跃RxiaomiZxmb10pZxmb9pp�
-979898232191	代码雨	watchface"xianshengxingge-watchface*	code-rain2007dee3:media/icon.webpBmedia/cover.pngJ数字J动效J点阵RxiaomiZxmb10Zxmrw5Zxmb10nfcp�
-979882494510米环管理Pro	watchface"zuanyingabc*astrobox-resource-9798824945102e67bbe7:media/icon2_resized.webpBmedia/11.webpJ米环管理J实用J免费J工具RxiaomiZxmb10p�
+979898232191	代码雨	watchface"xianshengxingge-watchface*	code-rain2007dee3:media/icon.webpBmedia/cover.pngJ数字J动效J点阵RxiaomiZxmb10Zxmrw5Zxmb10nfcp�
+979882494510米环管理Pro	watchface"zuanyingabc*astrobox-resource-9798824945102e67bbe7:media/icon2_resized.webpBmedia/11.webpJ米环管理J实用J免费J工具RxiaomiZxmb10pp�
 com.openblack.map腕上地图	quick_app"	dm1366631*$astrobox-resource-com-openblack-maps2d354ee7:media/logo.pngB,media/header_wanshang_ditu_1200x800_paid.pngJ地图J离线地图J导航J骑行J徒步J工具RxiaomiZxmb10pb
 force_paidp�
 979853987375交轨仪表	watchface"xianshengxingge-watchface*astrobox-watchface23e53f0b:media/icon.webpBmedia/封面.pngJ运动健康J步数J数字RxiaomiZxmb10Zxmrw5Zxmb11Zxmb10pZxmrw6Zxmb9pZxmws3Zxmws441Zxmws541Zxmws5Zxmb9Zxmb10nfcZxmb11nfcp�
